@@ -1,0 +1,10 @@
+C:\SEMESTER 4\KPL\Tjurnalmodul3\bin\Debug\Tjurnalmodul3.exe.config
+C:\SEMESTER 4\KPL\Tjurnalmodul3\bin\Debug\Tjurnalmodul3.exe
+C:\SEMESTER 4\KPL\Tjurnalmodul3\bin\Debug\Tjurnalmodul3.pdb
+C:\SEMESTER 4\KPL\Tjurnalmodul3\obj\Debug\Tjurnalmodul3.csproj.AssemblyReference.cache
+C:\SEMESTER 4\KPL\Tjurnalmodul3\obj\Debug\Tjurnalmodul3.Form1.resources
+C:\SEMESTER 4\KPL\Tjurnalmodul3\obj\Debug\Tjurnalmodul3.Properties.Resources.resources
+C:\SEMESTER 4\KPL\Tjurnalmodul3\obj\Debug\Tjurnalmodul3.csproj.GenerateResource.cache
+C:\SEMESTER 4\KPL\Tjurnalmodul3\obj\Debug\Tjurnalmodul3.csproj.CoreCompileInputs.cache
+C:\SEMESTER 4\KPL\Tjurnalmodul3\obj\Debug\Tjurnalmodul3.exe
+C:\SEMESTER 4\KPL\Tjurnalmodul3\obj\Debug\Tjurnalmodul3.pdb
